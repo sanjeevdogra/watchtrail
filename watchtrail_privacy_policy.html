@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WatchTrail – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      padding: 2.5rem 2.5rem 3rem;
+    }
+    h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #c8102e;
+      margin-bottom: 0.25rem;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #666;
+      margin-bottom: 2rem;
+    }
+    .tldr {
+      background: #fff8f0;
+      border-left: 4px solid #c8102e;
+      border-radius: 6px;
+      padding: 0.9rem 1.2rem;
+      margin-bottom: 2rem;
+      font-size: 0.95rem;
+      color: #333;
+    }
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 2rem 0 0.6rem;
+      color: #111;
+    }
+    p, li { font-size: 0.95rem; color: #444; }
+    ul { padding-left: 1.4rem; margin-top: 0.4rem; }
+    ul li { margin-bottom: 0.35rem; }
+    code {
+      background: #f3f3f3;
+      border-radius: 4px;
+      padding: 0.1em 0.4em;
+      font-size: 0.88rem;
+      color: #c8102e;
+    }
+    a { color: #c8102e; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid #eee;
+      font-size: 0.82rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>WatchTrail – Privacy Policy</h1>
+    <p class="meta">Last updated: May 2026 &nbsp;·&nbsp; Publisher: Extensia Studio</p>
+
+    <div class="tldr">
+      <strong>TL;DR:</strong> WatchTrail stores everything locally on your device.
+      It does not send any data to any server, ever.
+    </div>
+
+    <h2>What the Extension Does</h2>
+    <p>
+      WatchTrail is a browser extension for Chrome and Microsoft Edge that quietly tracks
+      what you watch and search on <strong>Netflix</strong> and
+      <strong>Amazon Prime Video</strong>. It stores a personal watch history and search
+      history locally in your browser so you can resume titles with one click and re-run
+      past searches. Nothing leaves your device.
+    </p>
+
+    <h2>Data Collected and Stored Locally</h2>
+    <p>While tracking is enabled, the extension reads the following from streaming pages you visit:</p>
+    <ul>
+      <li>Title name, platform (Netflix / Prime Video), and the watch URL.</li>
+      <li>Current playback position and total video duration (from the <code>&lt;video&gt;</code> element).</li>
+      <li>Search queries typed into Netflix or Prime Video (read from the page URL).</li>
+      <li>Your extension preferences (theme, tracking toggle, completion threshold).</li>
+    </ul>
+    <p>
+      All of this is stored exclusively in your browser's local IndexedDB via
+      <a href="https://dexie.org" target="_blank" rel="noreferrer">Dexie</a>.
+      It never leaves your machine.
+    </p>
+
+    <h2>What We Do Not Do</h2>
+    <ul>
+      <li>We do not transmit any data over the network.</li>
+      <li>We do not use analytics, telemetry, crash reporting, or any third-party SDK.</li>
+      <li>We do not require sign-in. There are no user accounts.</li>
+      <li>We do not read or interact with any website other than Netflix and Prime Video.</li>
+      <li>We do not use remote code. All extension logic is bundled at build time.</li>
+    </ul>
+
+    <h2>Permissions Explained</h2>
+    <ul>
+      <li>
+        <code>storage</code> – Persist your settings and preferences on-device.
+      </li>
+      <li>
+        <code>tabs</code> – Open a streaming title or search URL in a new tab when
+        you click an item in the popup. Also used to open the welcome page on first install.
+        Not used to monitor or read tab content.
+      </li>
+      <li>
+        <code>alarms</code> – Reserved for future periodic cleanup of old history entries.
+        Currently declared but not actively used.
+      </li>
+      <li>
+        <strong>Host permissions</strong> for <code>*.netflix.com</code>,
+        <code>*.primevideo.com</code>, and <code>amazon.&lt;tld&gt;/gp/video/*</code> –
+        Required so the content script can read playback state, title metadata, and
+        search queries from streaming pages. No page content is transmitted.
+      </li>
+    </ul>
+
+    <h2>Your Data, Your Control</h2>
+    <ul>
+      <li><strong>Options → Tracking enabled</strong> — turns all capture off entirely.</li>
+      <li><strong>Options → Warning → Clear watch history / Clear searches</strong> — wipes your data instantly.</li>
+      <li>Uninstalling the extension removes all stored data from your device.</li>
+    </ul>
+
+    <h2>Policy Changes</h2>
+    <p>
+      We may update this policy in the future. Any changes will be reflected on this page
+      with an updated date at the top.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      If you have questions about this privacy policy, contact us at:
+      <a href="mailto:extensiastudio@gmail.com">extensiastudio@gmail.com</a>
+    </p>
+
+    <footer>
+      WatchTrail is developed by Extensia Studio. This extension is not affiliated with
+      Netflix, Amazon, or any streaming platform.
+    </footer>
+  </div>
+</body>
+</html>
